@@ -1,4 +1,5 @@
 import { CalculateMetadataFunction, Composition } from "remotion";
+import { Template } from "./template";
 
 type Props = {};
 
@@ -10,16 +11,12 @@ export const MyComposition = () => {
   return (
     <Composition
       id="MyComp"
-      component={MyComponent}
-      durationInFrames={60}
+      component={Template}
+      durationInFrames={649}
       fps={30}
-      width={1280}
-      height={720}
+      width={736}
+      height={414}
       calculateMetadata={calculateMetadata}
     />
   );
-};
-
-export const MyComponent: React.FC<Props> = () => {
-  return null;
 };
